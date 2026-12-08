@@ -12,7 +12,7 @@ Minimal FreeBSD live image (mfsBSD-based), small ISO, root in RAM, optional pers
 
 ## Download
 
-See [Releases](https://github.com/TU_USUARIO/agenticbsd/releases) for the ISO and SHA256.
+See [Releases](https://github.com/mp1987d-pixel/agenticbsd/releases) for the ISO and SHA256.
 
 ## Verify
 
