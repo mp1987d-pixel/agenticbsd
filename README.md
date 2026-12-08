@@ -6,8 +6,8 @@ Minimal FreeBSD live image (mfsBSD-based), small ISO, root in RAM, optional pers
 
 - FreeBSD 15.1-RELEASE, amd64
 - Mini ISO (~40 MB class)
-- `pkg` / `pkg-static` available
-- Boot menu branded AlpineBSD
+- `pkg` / `pkg-static`, Lua 5.4, QuickJS, SQLite3, cURL, jq, and ca_root_nss available
+- Boot menu branded AgenticBSD
 - Default login: `root` / `agenticbsd`
 
 ## Download
